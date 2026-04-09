@@ -69,7 +69,7 @@ O programa exibe:
 ```bash
 cobc -x Determinante-Delta.cbl
 ./Determinante-Delta
-
+```
 ---
 
 ## 📚 Conceitos praticados
